@@ -4,13 +4,13 @@ class Mailsift < Formula
   # Private release asset — GitHub assets API + token from the environment.
   # (A HEAD git clone can't work: Homebrew's fetch sandbox denies reading ~, so git
   # never reaches its credential helper.) The repo's release.sh stamps these three.
-  url "https://api.github.com/repos/NSExceptional/mailsift/releases/assets/652609802",
+  url "https://api.github.com/repos/NSExceptional/mailsift/releases/assets/652618181",
       headers: [
         "Accept: application/octet-stream",
         "Authorization: Bearer #{ENV.fetch("HOMEBREW_GITHUB_API_TOKEN", "")}",
       ]
-  version "0.1.1"
-  sha256 "fb8d60523d455d8c51af2e5ffc106372d6c8baa3240a021263eba9ad0913e5db"
+  version "0.1.2"
+  sha256 "3054e08a0b2d50a06f87f37c50d632b7547aff11b5a5168e16752e5fe2b1f499"
 
   depends_on :macos
   # Runs the TypeScript sources directly (type stripping, node:sqlite): no build, no npm deps.
